@@ -1,0 +1,25 @@
+name: meal_plan_app
+description: A Flutter app to manage and reschedule meal delivery slots.
+
+# The following defines the version and build number for your application.
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.8.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^0.13.6
+  intl: ^0.18.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  # Uncomment and add assets here if you have images or files to include
+  # assets:
+  #   - assets/images/
